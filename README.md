@@ -124,4 +124,3 @@ AgriShield-AI is built to scale into a commercial Agricultural SaaS solution:
 1. **Low-spec offline deployment:** Since models compile under 1MB, we can ship them pre-installed on low-cost hardware sensors for farmers, requiring zero cell signal.
 2. **Predictive Analytics:** Aggregating crop diagnostic data from mobile apps allows mapping regional pathogen outbreaks, which can be licensed to government ministries and agricultural cooperatives for early crop security forecasting.
 3. **API-as-a-Service:** Licensing the FastAPI service to commercial tractor and drone spray manufacturers, allowing autonomous crop sprays when drone cameras spot diseased foliage.
-
